@@ -2,26 +2,30 @@ document.documentElement.classList.remove("no-js");
 
 // Frosted navigation once the page scrolls past the top of the hero.
 const nav = document.getElementById("nav");
-const updateNav = () => nav.classList.toggle("is-scrolled", window.scrollY > 40);
-updateNav();
-window.addEventListener("scroll", updateNav, { passive: true });
+if (nav) {
+    const updateNav = () => nav.classList.toggle("is-scrolled", window.scrollY > 40);
+    updateNav();
+    window.addEventListener("scroll", updateNav, { passive: true });
+}
 
 // Hero window: straightens up from a tilt as the page scrolls (see .window-frame in styles.css).
 const windowFrame = document.querySelector(".window-frame");
-const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-let frameRequested = false;
-const updateWindow = () => {
-    frameRequested = false;
-    const progress = Math.min(1, Math.max(0, window.scrollY / (window.innerHeight * 0.55)));
-    windowFrame.style.setProperty("--p", reduceMotion.matches ? 1 : progress.toFixed(3));
-};
-updateWindow();
-window.addEventListener("scroll", () => {
-    if (!frameRequested) {
-        frameRequested = true;
-        requestAnimationFrame(updateWindow);
-    }
-}, { passive: true });
+if (windowFrame) {
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let frameRequested = false;
+    const updateWindow = () => {
+        frameRequested = false;
+        const progress = Math.min(1, Math.max(0, window.scrollY / (window.innerHeight * 0.55)));
+        windowFrame.style.setProperty("--p", reduceMotion.matches ? 1 : progress.toFixed(3));
+    };
+    updateWindow();
+    window.addEventListener("scroll", () => {
+        if (!frameRequested) {
+            frameRequested = true;
+            requestAnimationFrame(updateWindow);
+        }
+    }, { passive: true });
+}
 
 // Fade elements in as they scroll into view.
 const observer = new IntersectionObserver((entries) => {
@@ -50,8 +54,11 @@ themeButtons.forEach((button) => {
 
 // Hovering a device card lifts that device in the lineup.
 const lineup = document.getElementById("lineup");
-document.querySelectorAll(".device-card").forEach((card) => {
-    const device = lineup.querySelector(`.lu[data-device="${card.dataset.device}"]`);
-    card.addEventListener("mouseenter", () => device.classList.add("is-focused"));
-    card.addEventListener("mouseleave", () => device.classList.remove("is-focused"));
-});
+if (lineup) {
+    document.querySelectorAll(".device-card").forEach((card) => {
+        const device = lineup.querySelector(`.lu[data-device="${card.dataset.device}"]`);
+        if (!device) return;
+        card.addEventListener("mouseenter", () => device.classList.add("is-focused"));
+        card.addEventListener("mouseleave", () => device.classList.remove("is-focused"));
+    });
+}

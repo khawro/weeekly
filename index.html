@@ -3,19 +3,90 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Weeekly: your whole week, at a glance</title>
-    <meta name="description" content="Weeekly is a calm weekly planner for Mac, iPad, iPhone and Apple Watch. One price, $29, lifetime access on every device.">
+    <title>Weeekly — Minimal Weekly Planner for Mac, iPhone, iPad &amp; Watch</title>
+    <meta name="description" content="Weeekly is a minimal weekly planner for Mac, iPhone, iPad and Apple Watch. One calm page for the whole week. $29 once, lifetime access, private iCloud sync.">
     <meta name="p:domain_verify" content="ef96481c39574c927e864ca11f1f6393">
-    <meta property="og:title" content="Weeekly: your whole week, at a glance">
-    <meta property="og:description" content="A calm weekly planner for Mac, iPad, iPhone and Apple Watch. $29 once, yours forever.">
-    <meta property="og:image" content="https://weeekly.app/assets/meadow.jpg">
     <link rel="canonical" href="https://weeekly.app/">
+    <meta property="og:url" content="https://weeekly.app/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Weeekly">
+    <meta property="og:title" content="Weeekly — Minimal Weekly Planner for Mac, iPhone, iPad &amp; Watch">
+    <meta property="og:description" content="Weeekly is a minimal weekly planner for Mac, iPhone, iPad and Apple Watch. One calm page for the whole week. $29 once, lifetime access, private iCloud sync.">
+    <meta property="og:image" content="https://weeekly.app/assets/meadow.jpg">
+    <meta property="og:image:width" content="1920">
+    <meta property="og:image:height" content="1071">
+    <meta property="og:image:alt" content="Weeekly, a calm weekly planner, over a painted meadow">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Weeekly — Minimal Weekly Planner for Mac, iPhone, iPad &amp; Watch">
+    <meta name="twitter:description" content="Weeekly is a minimal weekly planner for Mac, iPhone, iPad and Apple Watch. One calm page for the whole week. $29 once, lifetime access, private iCloud sync.">
+    <meta name="twitter:image" content="https://weeekly.app/assets/meadow.jpg">
+    <meta name="twitter:image:alt" content="Weeekly, a calm weekly planner, over a painted meadow">
     <meta name="apple-itunes-app" content="app-id=6830207991">
     <meta name="theme-color" content="#3D7BFF">
     <link rel="icon" type="image/png" href="assets/favicon.png">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
     <link rel="preload" as="image" href="assets/meadow.webp" type="image/webp">
-    <link rel="stylesheet" href="styles.css?v=5">
+    <link rel="stylesheet" href="styles.css?v=6">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "SoftwareApplication",
+                "@id": "https://weeekly.app/#app",
+                "name": "Weeekly: Planner & To-Do",
+                "description": "A calm weekly planner for Mac, iPad, iPhone and Apple Watch. $29 once, synced with your own iCloud.",
+                "operatingSystem": "macOS, iOS, iPadOS, watchOS",
+                "applicationCategory": "ProductivityApplication",
+                "url": "https://weeekly.app/",
+                "downloadUrl": "https://apps.apple.com/app/id6830207991",
+                "installUrl": "https://apps.apple.com/app/id6830207991",
+                "offers": {
+                    "@type": "Offer",
+                    "price": "29",
+                    "priceCurrency": "USD"
+                }
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "Is it really a one-time payment?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. $29 once gets you Weeekly on Mac, iPad, iPhone and Apple Watch, including future updates. No subscription, ever."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Where is my data stored?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "On your devices and in your own private iCloud account. We don't run servers and we can't see your tasks."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Do I need all four devices?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "No. Weeekly works great on a single device. Every extra device you add simply stays in sync."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "Does it work offline?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "Yes. Your week is stored on your device, so you can plan without a connection. Changes sync through iCloud as soon as you're back online."
+                        }
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
 
@@ -58,8 +129,9 @@
             <h1 class="hero-logo">
                 <picture>
                     <source srcset="assets/logo.webp" type="image/webp">
-                    <img src="assets/logo.png" alt="Weeekly" width="700" height="199">
+                    <img src="assets/logo.png" alt="" width="700" height="199">
                 </picture>
+                <span class="visually-hidden">Weeekly — Minimal Weekly Planner for Mac, iPhone, iPad and Apple Watch</span>
             </h1>
             <p class="hero-tagline">Your whole week, at a glance.<br>Then go outside.</p>
             <div class="hero-actions">
@@ -348,6 +420,12 @@
                 </div>
             </nav>
         </div>
+        <nav class="footer-compare" aria-label="Compare">
+            <p class="footer-head">Compare</p>
+            <a href="tweek-alternative/">Tweek alternative</a>
+            <a href="teuxdeux-alternative/">TeuxDeux alternative</a>
+            <a href="minimalist-mac-planner/">Minimalist Mac planner</a>
+        </nav>
         <div class="footer-fine">
             <p>© 2026 OFF Konrad Hawro, NIP PL6121837728. Apple, Mac, iPad, iPhone and Apple Watch are trademarks of Apple Inc.</p>
             <nav class="footer-legal" aria-label="Legal">
