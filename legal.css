@@ -37,10 +37,8 @@ main p a,main li a{color:var(--accent)}
 .address{color:var(--muted);margin-top:8px}
 .get{display:inline-block;margin-top:18px;color:var(--accent);font-weight:bold}
 
-.cartoon{display:block;aspect-ratio:5/4;flex:none;background:url('assets/playful-cartoon.webp') no-repeat;background-size:300% 100%;mix-blend-mode:multiply}
-.cartoon-rest{background-position:0 0;width:144px}
-.cartoon-tasks{background-position:50% 0;width:105px}
-.cartoon-cat{background-position:100% 0;width:120px}
+.cartoon{display:block;aspect-ratio:5/4;flex:none;background-repeat:no-repeat;mix-blend-mode:multiply}
+.cartoon-devices{background-image:url('assets/support-devices.webp');background-size:contain;background-position:center;width:130px}
 
 footer{grid-column:2;border-top:1px solid var(--line);padding-top:20px;font-size:var(--small);color:var(--muted);display:flex;flex-direction:column;gap:6px}
 footer nav{display:flex;flex-wrap:wrap;gap:4px 15px}
@@ -52,10 +50,10 @@ footer a:hover{text-decoration:underline}
     header{position:static;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px}
     .nav{flex-direction:row;flex-wrap:wrap;justify-content:flex-end;gap:12px;font-size:var(--small)}
 }
-@media(max-width:600px){.intro{gap:14px}.cartoon-rest{width:108px}.cartoon-tasks{width:84px}.cartoon-cat{width:92px}}
+@media(max-width:600px){.intro{gap:14px}.cartoon-devices{width:100px}}
 @media(max-width:460px){
     .page{padding-inline:20px}
     header{flex-direction:column;align-items:flex-start;margin-bottom:26px}
     .nav{justify-content:flex-start}
-    .cartoon-rest,.cartoon-tasks,.cartoon-cat{width:78px}
+    .cartoon-devices{width:84px}
 }
