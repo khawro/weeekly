@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="no-js" data-app-theme="light">
+<html lang="en" >
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,11 +22,9 @@
     <meta name="twitter:image" content="https://weeekly.app/assets/meadow.jpg">
     <meta name="twitter:image:alt" content="Weeekly, a calm weekly planner, over a painted meadow">
     <meta name="apple-itunes-app" content="app-id=6830207991">
-    <meta name="theme-color" content="#3D7BFF">
+    <meta name="theme-color" content="#f8f6ef">
     <link rel="icon" type="image/png" href="assets/favicon.png">
     <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-    <link rel="preload" as="image" href="assets/meadow.webp" type="image/webp">
-    <link rel="stylesheet" href="styles.css?v=7">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -87,359 +85,91 @@
         ]
     }
     </script>
+
+<style>
+:root{color-scheme:light;--paper:#f8f6ef;--ink:#272720;--muted:#595a51;--line:#d5d2c8;--accent:#59694d;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}img{display:block;max-width:100%;height:auto}a{color:inherit;text-underline-offset:4px}a:hover{color:var(--accent)}a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:5px}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.04;letter-spacing:-.05em}h2{font-size:clamp(38px,5.5vw,65px)}h3{font-size:29px;letter-spacing:-.035em}.shell{max-width:1080px;padding-inline:32px;margin-inline:auto}.narrow{max-width:700px;margin-inline:auto}.skip{position:absolute;left:12px;top:-100px;background:var(--ink);color:white;padding:10px;z-index:10}.skip:focus{top:12px}
+header{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:90px;border-bottom:1px solid var(--line)}.wordmark{font:700 29px/1 var(--serif);letter-spacing:-.075em;text-decoration:none}.wordmark i{font-style:normal;color:var(--accent)}nav{display:flex;align-items:center;gap:27px;font-size:13px}nav a{text-decoration:none}nav a:hover{text-decoration:underline}.nav-download{border-bottom:1px solid currentColor;padding-bottom:2px}
+.hero{padding-block:85px 45px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:36px}.eyebrow{font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:650;color:var(--muted);margin-bottom:20px}h1{font-size:clamp(52px,7vw,92px);line-height:.98;letter-spacing:-.066em}h1 em{font-weight:400;color:var(--accent)}.intro{max-width:440px;margin-top:24px;font-size:18px;color:var(--muted);line-height:1.6}.action{display:inline-flex;align-items:center;gap:12px;padding:12px 21px;background:var(--ink);color:var(--paper);font-weight:550;font-size:14px;text-decoration:none;border:1px solid var(--ink);border-radius:3px;min-height:48px}.action:hover{background:var(--accent);border-color:var(--accent);color:white}.hero-actions{margin-top:27px;display:flex;gap:15px;align-items:center;flex-wrap:wrap}.quiet{font-size:12px;color:var(--muted)}.drawing{width:100%;max-width:420px;justify-self:center;overflow:visible}.ink{fill:none;stroke:var(--ink);stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}.wash{fill:#e2e4d7;stroke:none}.hand{font:italic 13px var(--serif);fill:var(--muted)}
+.showcase{padding-block:18px 78px}.screen{background:#eeece4;border:1px solid var(--line);border-radius:7px;padding:13px;overflow:hidden}.screen img{width:100%;border:1px solid #c9c6bd;border-radius:4px}.figure-note{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:15px;font-size:12px;color:var(--muted)}.themes{display:flex;gap:8px;align-items:center}.themes button{font:inherit;font-size:11px;color:var(--muted);border:1px solid transparent;background:transparent;cursor:pointer;padding:6px 9px;border-radius:3px}.themes button[aria-pressed=true]{border-color:var(--line);color:var(--ink);background:#eeece4}
+.section{border-top:1px solid var(--line);padding-block:70px}.section-intro{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:end}.section-intro p{color:var(--muted);max-width:420px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:35px;margin-top:48px}.feature svg{width:96px;height:76px;margin-bottom:16px}.feature p{font-size:15px;color:var(--muted);margin-top:12px}.devices{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.devices p{margin-top:20px;color:var(--muted)}.devices-visual{display:flex;align-items:end;justify-content:center;gap:14px}.devices-visual img:first-child{width:62%}.devices-visual img:last-child{width:24%}.device-note{text-align:center;color:var(--muted);font-size:12px;margin-top:14px}.closing{text-align:center}.closing .drawing{max-width:150px;margin:0 auto 15px}.closing p:not(.eyebrow){margin:18px auto 23px;color:var(--muted);max-width:490px}.faq h2{font-size:42px;margin-bottom:25px}details{border-bottom:1px solid var(--line);padding-block:15px}summary{cursor:pointer;font-size:15px;font-weight:550}details p{font-size:15px;color:var(--muted);padding:9px 18px 4px 0}.featured{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px;font-size:12px;color:var(--muted);padding-top:25px}.featured a{text-decoration:none;border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line);padding-block:32px 38px;color:var(--muted);font-size:12px}.footer-top{display:flex;justify-content:space-between;gap:24px;align-items:center}.footer-top .wordmark{color:var(--ink)}.footer-links{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:20px}.legal{font-size:11px;margin-top:20px}
+@media(max-width:700px){.shell{padding-inline:22px}header{min-height:70px;gap:10px}nav{gap:15px}.nav-features{display:none}.hero{grid-template-columns:1fr;padding-block:55px 25px;gap:22px}.hero .drawing{max-width:260px;justify-self:center}.intro{font-size:16px}.hero h1{font-size:clamp(49px,11vw,72px)}.showcase{padding-block:5px 48px}.screen{padding:5px}.figure-note{align-items:flex-start;flex-direction:column;gap:7px}.section{padding-block:48px}.section-intro,.devices{grid-template-columns:1fr;gap:24px}.features{grid-template-columns:1fr;gap:32px;margin-top:30px}.feature{display:grid;grid-template-columns:76px 1fr;column-gap:18px;align-items:start}.feature svg{grid-row:span 2;width:72px;height:62px;margin:0}.feature p{margin-top:6px}.devices-visual{max-width:400px;margin:auto}.footer-top{align-items:start;flex-direction:column;gap:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-
-<!-- Die-cut sticker outline: grows the emoji's shape evenly, smooths the edge, fills it white -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <filter id="sticker-outline" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
-        <feMorphology in="SourceAlpha" operator="dilate" radius="5" result="grown"/>
-        <feGaussianBlur in="grown" stdDeviation="1.6" result="soft"/>
-        <feComponentTransfer in="soft" result="edge"><feFuncA type="linear" slope="6" intercept="-2"/></feComponentTransfer>
-        <feFlood flood-color="#fff"/>
-        <feComposite in2="edge" operator="in" result="outline"/>
-        <feMerge><feMergeNode in="outline"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-</svg>
-
-<header class="nav" id="nav">
-    <a class="nav-brand" href="#top" aria-label="Weeekly home">
-        <img src="assets/icon.png" alt="" width="28" height="28">
-        <span>Weeekly</span>
-    </a>
-    <nav class="nav-links" aria-label="Sections">
-        <a href="#features">Features</a>
-        <a href="#devices">Devices</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#faq">FAQ</a>
-    </nav>
-    <a class="btn btn-small" href="#pricing">Get Weeekly</a>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+<header>
+<a class="wordmark" href="#main" aria-label="Weeekly home">weeekly<i>.</i></a>
+<nav aria-label="Main navigation"><a class="nav-features" href="#features">Features</a><a href="#faq">FAQ</a><a class="nav-download" href="https://apps.apple.com/app/id6830207991">Get the app ↗</a></nav>
 </header>
-
-<main id="top">
-
-    <!-- Hero: the meadow illustration with the logo in the sky -->
-    <section class="hero">
-        <picture class="hero-bg">
-            <source srcset="assets/meadow.webp" type="image/webp">
-            <img src="assets/meadow.jpg" alt="" fetchpriority="high">
-        </picture>
-        <div class="hero-content">
-            <p class="hero-platforms">Mac · iPad · iPhone · Apple Watch</p>
-            <h1 class="hero-logo">
-                <picture>
-                    <source srcset="assets/logo.webp" type="image/webp">
-                    <img src="assets/logo.png" alt="" width="700" height="199">
-                </picture>
-                <span class="visually-hidden">Weeekly — Minimal Weekly Planner for Mac, iPhone, iPad and Apple Watch</span>
-            </h1>
-            <p class="hero-tagline">Your whole week, at a glance.<br>Then go outside.</p>
-            <div class="hero-actions">
-                <a class="btn btn-primary" href="https://apps.apple.com/app/id6830207991"><svg class="btn-apple" viewBox="0 0 17 20" aria-hidden="true"><path d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.8 1.3 10.3.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.2zM11.6 3c.7-.9 1.2-2 1-3.2-1 0-2.2.7-3 1.5-.6.7-1.2 1.9-1 3.1 1.1.1 2.3-.6 3-1.4z"/></svg>Get Weeekly free</a>
-                <a class="btn btn-glass" href="#features">See how it works</a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Mac window, overlapping the bottom of the hero -->
-    <section class="showcase" aria-label="Weeekly on the Mac">
-        <div class="window-frame">
-            <div class="mac-window">
-                <img class="shot t-light" src="assets/mac-light.webp" width="3000" height="1560"
-                     alt="Weeekly on the Mac: seven day columns with colorful task pills and emoji stickers, Warm Light theme">
-                <img class="shot t-meadow" src="assets/mac-meadow.webp" width="3000" height="1560"
-                     alt="Weeekly on the Mac in the Meadow theme, under a painted sky" loading="lazy">
-                <img class="shot t-dark" src="assets/mac-dark.webp" width="3000" height="1560"
-                     alt="Weeekly on the Mac in the Dark theme" loading="lazy">
-            </div>
-        </div>
-        <div class="theme-switch reveal" role="group" aria-label="App theme">
-            <button type="button" data-set-theme="meadow" aria-pressed="false" aria-label="Meadow" title="Meadow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H7a5 5 0 1 1 1.1-9.9A6 6 0 0 1 19.6 11a4 4 0 0 1-2.1 8z"/></svg></button>
-            <button type="button" class="is-active" data-set-theme="light" aria-pressed="true" aria-label="Warm Light" title="Warm Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button>
-            <button type="button" data-set-theme="dark" aria-pressed="false" aria-label="Dark" title="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
-        </div>
-    </section>
-
-    <!-- Intro statement -->
-    <section class="statement">
-        <p class="eyebrow reveal">A planner, not a project manager</p>
-        <h2 class="reveal">Seven days. One page.</h2>
-        <p class="lead reveal">Weeekly gives you a paper-like week where every task lives on a day. Write it down, color it in,
-            tick it off. That's the whole idea, and it turns out to be all you need.</p>
-    </section>
-
-    <div class="featured">
-        <p class="featured-label">Featured on</p>
-        <div class="featured-badges">
-            <a href="https://macpip.com/apps/weeekly-planner-to-do?ref=badge"><img src="https://macpip.com/badge/weeekly-planner-to-do.svg" width="204" height="58" alt="Listed on MacPip" loading="lazy"></a>
-            <a href="https://ipip.fyi/?ref=badge"><img src="https://ipip.fyi/badge.svg" width="220" height="56" alt="On iPip" loading="lazy"></a>
-            <a href="https://nativeshelf.com?ref=badge" target="_blank" rel="noopener" title="Featured on NativeShelf.com"><img src="https://nativeshelf.com/badge/dark.png?v=6" width="232" height="68" alt="Featured on NativeShelf.com" loading="lazy"></a>
-            <a href="https://formac.app" target="_blank" rel="noopener"><img src="https://formac.app/badge.svg" width="200" height="54" alt="Featured on Formac" loading="lazy"></a>
-        </div>
-    </div>
-
-    <!-- Features: one calm row per feature, text beside a single visual -->
-    <section class="features" id="features">
-        <article class="feature reveal-feature">
-            <div class="feature-text">
-                <h3>Color it in.</h3>
-                <p>Give a task one of eleven hand-picked colors to tell work, family and fun apart at a glance.</p>
-            </div>
-            <div class="feature-visual v-colors" aria-hidden="true">
-                <div class="day-mock glass">
-                    <div class="day-mock-head"><span>3 Nov</span><span>Tue</span></div>
-                    <div class="day-mock-row"><span class="pill" style="--c:#F3B111">Design review</span><b class="check"></b></div>
-                    <div class="day-mock-row">Call the dentist<b class="check"></b></div>
-                    <div class="day-mock-row"><span class="pill" style="--c:#5FAE6E">Groceries</span><b class="check"></b></div>
-                    <div class="day-mock-row">Read 30 pages<b class="check"></b></div>
-                    <div class="day-mock-row"></div>
-                </div>
-            </div>
-        </article>
-
-        <article class="feature feature-flip reveal-feature">
-            <div class="feature-text">
-                <h3>Stick a sticker on it.</h3>
-                <p>Put an emoji sticker on the things that matter, like a deadline, a trip or a birthday, and they stand out in your week at a glance.</p>
-            </div>
-            <div class="feature-visual v-stickers" aria-hidden="true">
-                <div class="stickers">
-                    <span style="--x:30%;--y:36%;--s:7rem;--r:-12deg;--d:.35s">🔥</span>
-                    <span style="--x:74%;--y:28%;--s:5rem;--r:16deg;--d:.55s">🚀</span>
-                    <span style="--x:62%;--y:70%;--s:6.5rem;--r:-6deg;--d:.75s">🍕</span>
-                    <span style="--x:24%;--y:74%;--s:4.6rem;--r:20deg;--d:.95s">🥑</span>
-                </div>
-            </div>
-        </article>
-
-        <article class="feature reveal-feature">
-            <div class="feature-text">
-                <h3>Set it once.</h3>
-                <p>Gym every Monday, rent every month. Repeating tasks show up on their own, week after week.</p>
-            </div>
-            <div class="feature-visual v-repeat" aria-hidden="true">
-                <span class="badge badge-repeat"><svg viewBox="0 0 24 24"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a3 3 0 0 1 3-3h15"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a3 3 0 0 1-3 3H3"/></svg></span>
-                <ul class="repeat-menu glass">
-                    <li>Every Day</li>
-                    <li>Every Weekday</li>
-                    <li class="is-checked">Every Week</li>
-                    <li>Every 2 Weeks</li>
-                    <li>Every Month</li>
-                    <li>Every Year</li>
-                </ul>
-            </div>
-        </article>
-
-        <article class="feature feature-flip reveal-feature">
-            <div class="feature-text">
-                <h3>A gentle nudge.</h3>
-                <p>Add a reminder to any task and get a notification on whichever device is closest to you.</p>
-            </div>
-            <div class="feature-visual v-remind" aria-hidden="true">
-                <span class="badge badge-bell"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
-                <div class="notification-stack">
-                    <div class="notification glass">
-                        <img src="assets/icon.png" alt="" width="40" height="40" loading="lazy">
-                        <div>
-                            <p class="notification-top"><b>Weeekly</b><span>now</span></p>
-                            <p class="notification-title">Call the dentist</p>
-                            <p class="notification-body">Today, 9:00</p>
-                        </div>
-                    </div>
-                    <div class="notification-back"></div>
-                </div>
-            </div>
-        </article>
-
-        <article class="feature reveal-feature">
-            <div class="feature-text">
-                <h3>Synced with iCloud.</h3>
-                <p>Your week follows you to every device, privately, through your own Apple Account. No sign-up, and no servers of ours.</p>
-            </div>
-            <div class="feature-visual v-cloud" aria-hidden="true">
-                <div class="cloud-sync">
-                    <svg class="cloud-glyph" viewBox="0 0 64 44"><defs><linearGradient id="cloud" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E3EEFF"/></linearGradient></defs><path d="M50.5 42H15a13 13 0 0 1-2.2-25.8A17 17 0 0 1 45.4 12 15 15 0 0 1 50.5 42z" fill="url(#cloud)"/></svg>
-                    <div class="cloud-devices glass"><svg viewBox="0 0 48 48"><rect x="8" y="9" width="32" height="22" rx="2.5"/><path d="M3 35.5h42l-1.6 2.6a2 2 0 0 1-1.7.9H6.3a2 2 0 0 1-1.7-.9z"/></svg><svg viewBox="0 0 48 48"><rect x="9" y="4" width="30" height="40" rx="4"/></svg><svg viewBox="0 0 48 48"><rect x="14" y="3" width="20" height="42" rx="5"/><path d="M21.5 7.5h5"/></svg><svg viewBox="0 0 48 48"><path d="M17 13.5 18.6 5h10.8l1.6 8.5M17 34.5l1.6 8.5h10.8l1.6-8.5"/><rect x="12" y="13" width="23" height="22" rx="6.5"/></svg></div>
-                </div>
-            </div>
-        </article>
-    </section>
-
-    <!-- Devices: all four in one lineup, then one card per device -->
-    <section class="devices" id="devices">
-        <div class="section-head">
-            <p class="eyebrow reveal">Everywhere you are</p>
-            <h2 class="reveal">One week.<br>Four devices.</h2>
-            <p class="lead reveal">Plan on the big screen, check things off on the go, glance at today on your wrist.
-                Every change shows up everywhere, in seconds.</p>
-        </div>
-
-        <div class="theme-switch reveal" role="group" aria-label="App theme">
-            <button type="button" data-set-theme="meadow" aria-pressed="false" aria-label="Meadow" title="Meadow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H7a5 5 0 1 1 1.1-9.9A6 6 0 0 1 19.6 11a4 4 0 0 1-2.1 8z"/></svg></button>
-            <button type="button" class="is-active" data-set-theme="light" aria-pressed="true" aria-label="Warm Light" title="Warm Light"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button>
-            <button type="button" data-set-theme="dark" aria-pressed="false" aria-label="Dark" title="Dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
-        </div>
-
-        <div class="lineup reveal" id="lineup">
-            <!-- Apple product images (Apple Design Resources) with the app's screens inside -->
-            <figure class="lu lu-mac" data-device="mac">
-                <img class="t-meadow" src="assets/official/mac-meadow.webp" width="1930" height="1270" loading="lazy" alt="Weeekly on a MacBook Pro: the whole week in seven columns">
-                <img class="t-light" src="assets/official/mac-light.webp" width="1930" height="1270" loading="lazy" alt="">
-                <img class="t-dark" src="assets/official/mac-dark.webp" width="1930" height="1270" loading="lazy" alt="">
-            </figure>
-            <figure class="lu lu-ipad" data-device="ipad">
-                <img class="t-meadow" src="assets/official/ipad-meadow.webp" width="1150" height="1500" loading="lazy" alt="Weeekly on iPad Pro in portrait: the whole week in two rows of days">
-                <img class="t-light" src="assets/official/ipad-light.webp" width="1150" height="1500" loading="lazy" alt="">
-                <img class="t-dark" src="assets/official/ipad-dark.webp" width="1150" height="1500" loading="lazy" alt="">
-            </figure>
-            <figure class="lu lu-iphone" data-device="iphone">
-                <img class="t-meadow" src="assets/official/iphone-meadow.webp" width="735" height="1500" loading="lazy" alt="Weeekly on iPhone: today and the next days in a scrolling list">
-                <img class="t-light" src="assets/official/iphone-light.webp" width="735" height="1500" loading="lazy" alt="">
-                <img class="t-dark" src="assets/official/iphone-dark.webp" width="735" height="1500" loading="lazy" alt="">
-            </figure>
-            <figure class="lu lu-watch" data-device="watch">
-                <img src="assets/official/watch.webp" width="560" height="880" loading="lazy" alt="Weeekly on Apple Watch: today's tasks">
-            </figure>
-        </div>
-                    </div>
-                </div>
-            </figure>
-        </div>
-
-        <ul class="device-cards">
-            <li class="device-card reveal" data-device="mac">
-                <img class="device-photo" src="assets/official/card-mac.webp" width="119" height="72" alt="" loading="lazy">
-                <h3>Mac</h3>
-                <p>The whole week side by side. Type a task, hit Return, done.</p>
-                <a class="store-badge-official" href="https://apps.apple.com/app/id6830207991"><img src="assets/official/mac-app-store-badge.svg" alt="Download on the Mac App Store" width="156" height="40"></a>
-            </li>
-            <li class="device-card reveal" data-device="ipad">
-                <img class="device-photo" src="assets/official/card-ipad.webp" width="55" height="72" alt="" loading="lazy">
-                <h3>iPad</h3>
-                <p>The whole week on one screen. Drag a task to another day with your finger.</p>
-                <a class="store-badge-official" href="https://apps.apple.com/app/id6830207991"><img src="assets/official/app-store-badge.svg" alt="Download on the App Store" width="120" height="40"></a>
-            </li>
-            <li class="device-card reveal" data-device="iphone">
-                <img class="device-photo" src="assets/official/card-iphone.webp" width="35" height="72" alt="" loading="lazy">
-                <h3>iPhone</h3>
-                <p>Today first, the rest of the week below. Swipe to the next week.</p>
-                <a class="store-badge-official" href="https://apps.apple.com/app/id6830207991"><img src="assets/official/app-store-badge.svg" alt="Download on the App Store" width="120" height="40"></a>
-            </li>
-            <li class="device-card reveal" data-device="watch">
-                <img class="device-photo" src="assets/official/card-watch.webp" width="44" height="72" alt="" loading="lazy">
-                <h3>Apple Watch</h3>
-                <p>Today's tasks on your wrist. Tap to tick one off, swipe for tomorrow.</p>
-                <a class="store-badge-official" href="https://apps.apple.com/app/id6830207991"><img src="assets/official/app-store-badge.svg" alt="Download on the App Store" width="120" height="40"></a>
-            </li>
-        </ul>
-
-        <p class="sync-note reveal">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H7a5 5 0 1 1 1.1-9.9A6 6 0 0 1 19.6 11a4 4 0 0 1-2.1 8z"/></svg>
-            Free on all four devices, kept in sync with iCloud.
-        </p>
-    </section>
-
-    <!-- Pricing -->
-    <section class="pricing" id="pricing">
-        <picture class="pricing-bg" aria-hidden="true">
-            <source srcset="assets/meadow.webp" type="image/webp">
-            <img src="assets/meadow.jpg" alt="" loading="lazy">
-        </picture>
-        <div class="price-card">
-            <img class="price-icon reveal-icon" src="assets/icon.png" alt="" width="112" height="112" loading="lazy">
-            <p class="eyebrow">On the App Store</p>
-            <p class="price is-free">Free</p>
-            <p class="price-note">Free — no subscription.</p>
-            <ul class="price-list">
-                <li>Mac, iPad, iPhone and Apple Watch</li>
-                <li>iCloud sync across all your devices</li>
-                <li>Repeating tasks, reminders and stickers</li>
-                <li>Every future update included</li>
-            </ul>
-            <a class="btn btn-primary btn-block" href="https://apps.apple.com/app/id6830207991"><svg class="btn-apple" viewBox="0 0 17 20" aria-hidden="true"><path d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.8 1.3 10.3.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.2zM11.6 3c.7-.9 1.2-2 1-3.2-1 0-2.2.7-3 1.5-.6.7-1.2 1.9-1 3.1 1.1.1 2.3-.6 3-1.4z"/></svg>Get Weeekly free</a>
-            <p class="price-fine">Free on every device signed in to your Apple Account.</p>
-        </div>
-    </section>
-
-    <!-- FAQ -->
-    <section class="faq" id="faq">
-        <h2 class="reveal">Questions</h2>
-        <div class="faq-list">
-            <details class="reveal">
-                <summary>Is Weeekly free?</summary>
-                <p>Yes. Weeekly is free on the App Store for Mac, iPad, iPhone and Apple Watch, including future updates. No subscription.</p>
-            </details>
-            <details class="reveal">
-                <summary>Where is my data stored?</summary>
-                <p>On your devices and in your own private iCloud account. We don't run servers and we can't see your tasks.</p>
-            </details>
-            <details class="reveal">
-                <summary>Do I need all four devices?</summary>
-                <p>No. Weeekly works great on a single device. Every extra device you add simply stays in sync.</p>
-            </details>
-            <details class="reveal">
-                <summary>Does it work offline?</summary>
-                <p>Yes. Your week is stored on your device, so you can plan without a connection. Changes sync through iCloud as soon as you're back online.</p>
-            </details>
-        </div>
-    </section>
-
+<main id="main">
+<section class="hero" aria-labelledby="headline">
+<div>
+<p class="eyebrow">A little planner for everyday life</p>
+<h1 id="headline">Less planning.<br><em>More living.</em></h1>
+<p class="intro">A simple weekly planner for Mac, iPhone, iPad and Apple Watch. See your whole week at a glance and make room for what matters.</p>
+<div class="hero-actions"><a class="action" href="https://apps.apple.com/app/id6830207991">Get Weeekly free <span aria-hidden="true">↗</span></a><span class="quiet">No subscription. No sign-up.</span></div>
+</div>
+<svg class="drawing" viewBox="0 0 360 295" role="img" aria-labelledby="desk-title"><title id="desk-title">Ink sketch of an open weekly notebook, a mug and a little sprig</title>
+<path class="wash" d="M37 180Q120 139 231 155T328 221Q304 262 175 260T37 180Z"/>
+<g class="ink">
+<path d="M62 88Q114 68 180 91Q228 59 290 80L311 204Q239 191 183 224Q123 197 42 220Z"/>
+<path d="M60 92Q125 81 180 101Q231 73 286 85L303 195Q239 184 182 215Q118 187 49 210Z"/>
+<path d="M180 96L182 215M42 220L48 227Q123 205 183 231Q243 199 314 212L311 204"/>
+<path d="M68 109Q121 99 170 116M66 125Q120 115 170 132M63 143Q118 133 171 150M59 161Q117 151 172 168M55 180Q116 168 174 186"/>
+<path d="M193 113Q236 91 279 102M194 130Q238 107 282 119M195 147Q240 124 285 136M196 164Q241 141 289 154M196 181Q245 157 291 170"/>
+<path d="M95 105L86 189M133 108L128 192M223 101L231 190M257 94L269 179" stroke-width=".65"/>
+<path d="M73 135l4 4 8-10m23 29 4 4 9-10m35-24 4 3 6-7m34 25 4 4 8-9m38-13 3 4 7-9" stroke-width="2"/>
+<path d="M18 45Q39 35 64 46L60 79Q42 91 23 80Z M18 45Q42 57 64 46M64 50Q82 42 82 59Q79 71 62 70M29 36Q21 27 31 18M44 34Q53 25 45 14"/>
+<path d="M286 36L321 119L325 131L316 122L280 39Z M285 36L279 29L274 31L280 39M316 122L321 119"/>
+<path d="M113 258Q105 228 115 214M113 249Q87 247 89 231Q105 232 113 249M114 237Q137 235 135 221Q119 222 114 237"/>
+<path d="M235 241Q270 237 290 223M242 252Q276 247 303 231M34 234L50 233M34 239L44 239M151 254L164 253M150 259L159 258" stroke-width=".8"/>
+<path d="M12 112l5 8m-9-1 8 5m305-66 5-7m-1 16 11-2M99 48l-4-7m13 5 4-8"/>
+</g><text class="hand" x="202" y="278" transform="rotate(-4 202 278)">one week at a time</text>
+</svg>
+</section>
+<figure class="showcase" aria-label="See Weeekly on Mac">
+<div class="screen"><img id="app-screen" src="assets/mac-light.webp" width="3000" height="1560" alt="Weeekly on Mac, showing the whole week with seven columns, tasks and stickers" fetchpriority="high"></div>
+<figcaption class="figure-note"><span>Seven days. One page. A little more breathing room.</span><div class="themes" role="group" aria-label="Preview app themes"><button type="button" data-theme="light" aria-pressed="true">Warm light</button><button type="button" data-theme="meadow" aria-pressed="false">Meadow</button><button type="button" data-theme="dark" aria-pressed="false">Dark</button></div></figcaption>
+</figure>
+<section class="section" id="features">
+<div class="section-intro"><h2>Just enough.<br>Nothing more.</h2><p>Weeekly is a planner, not a project manager. Give each task a day, tick it off when you're done, and get on with your week.</p></div>
+<div class="features">
+<article class="feature"><svg viewBox="0 0 96 76" aria-hidden="true"><path class="wash" d="M17 13Q40 4 80 13L78 62 17 64Z"/><g class="ink"><path d="M16 12L77 9 81 64 12 67Z M30 12L28 5M63 10L63 3M14 25L78 23M37 25L35 65M57 25L60 65M14 45L79 43"/><path d="M20 33l4 4 6-9m14 23 4 4 7-9m12-15 4 4 6-8"/></g></svg><h3>See your week.</h3><p>Seven days side by side. Eleven task colors and little emoji stickers make your plans your own.</p></article>
+<article class="feature"><svg viewBox="0 0 96 76" aria-hidden="true"><path class="wash" d="M16 49Q30 15 68 18L83 52Q61 71 16 49Z"/><g class="ink"><path d="M28 34a21 21 0 1 1 38 14M66 48l-2-12m2 12 12-4M66 42a21 21 0 1 1-38-14M28 28l2 12m-2-12-12 4"/><path d="M48 18v6m0 29v6M26 43l6-1m30-13 6-1"/></g></svg><h3>Keep the rhythm.</h3><p>Repeating tasks and gentle reminders take care of the little things you don't want to forget.</p></article>
+<article class="feature"><svg viewBox="0 0 96 76" aria-hidden="true"><path class="wash" d="M13 44Q14 19 43 20T84 43Q71 63 18 59Z"/><g class="ink"><path d="M25 51Q9 51 10 39Q11 28 24 29Q27 14 42 14Q57 13 61 29Q78 25 82 39Q85 51 69 51Z M45 58v10M38 62l7 6 8-7M32 37l7 7 15-17"/></g></svg><h3>Keep it yours.</h3><p>Private iCloud sync, offline access and no extra account. Your tasks belong to you.</p></article>
+</div>
+</section>
+<section class="section devices" id="devices">
+<div><p class="eyebrow">Mac · iPhone · iPad · Apple Watch</p><h2>Wherever life<br>takes you.</h2><p>Plan on your Mac, check things off on the go, or glance at your wrist. Your week stays in sync across your Apple devices.</p></div>
+<figure><div class="devices-visual"><img src="assets/official/ipad-light.webp" width="1150" height="1500" alt="Weeekly on iPad in Warm Light theme" loading="lazy"><img src="assets/official/iphone-light.webp" width="735" height="1500" alt="Weeekly on iPhone in Warm Light theme" loading="lazy"></div><figcaption class="device-note">Your week travels with you.</figcaption></figure>
+</section>
+<section class="section closing" id="pricing">
+<svg class="drawing" viewBox="0 0 150 98" aria-hidden="true"><path class="wash" d="M16 78Q70 58 135 80L125 91H20Z"/><g class="ink"><path d="M12 81Q49 70 82 81T138 79M75 77Q77 48 73 25M73 43Q43 43 38 20Q62 17 73 43M76 58Q104 55 113 31Q88 28 76 58M73 30Q64 13 75 4Q91 19 73 30M29 82l-3-7m9 6 4-8m77 8 3-10m6 11 5-5"/></g></svg>
+<p class="eyebrow">Small, independent &amp; free</p><h2>Make room for life.</h2><p>Weeekly is free on all your Apple devices. No subscription, no sign-up, and no complicated productivity system to learn.</p><a class="action" href="https://apps.apple.com/app/id6830207991">Get Weeekly free ↗</a>
+<div class="featured"><span>Featured on</span><a href="https://macpip.com/apps/weeekly-planner-to-do?ref=badge">MacPip</a><a href="https://ipip.fyi/?ref=badge">iPip</a><a href="https://nativeshelf.com?ref=badge">NativeShelf</a><a href="https://formac.app">Formac</a></div>
+</section>
+<section class="section faq" id="faq"><div class="narrow"><h2>A few questions.</h2>
+<details><summary>Is Weeekly free?</summary><p>Yes. Weeekly is free on the App Store for Mac, iPad, iPhone and Apple Watch, including future updates. No subscription.</p></details>
+<details><summary>Where is my data stored?</summary><p>On your devices and in your own private iCloud account. We don't run servers and we can't see your tasks.</p></details>
+<details><summary>Do I need all four devices?</summary><p>No. Weeekly works great on a single device. Every extra device you add simply stays in sync.</p></details>
+<details><summary>Does it work offline?</summary><p>Yes. Your week is stored on your device, so you can plan without a connection. Changes sync through iCloud as soon as you're back online.</p></details>
+</div></section>
 </main>
-
-<!-- Footer: the hero illustration again, with a last call to action and links -->
-<footer class="footer">
-    <picture class="footer-sky" aria-hidden="true">
-        <source srcset="assets/meadow.webp" type="image/webp">
-        <img src="assets/meadow.jpg" alt="" loading="lazy">
-    </picture>
-    <div class="footer-inner">
-        <div class="footer-top">
-            <div class="footer-cta">
-                <p class="footer-tagline">Plan the week.<br>Then go outside.</p>
-                <a class="btn btn-light" href="https://apps.apple.com/app/id6830207991"><svg class="btn-apple" viewBox="0 0 17 20" aria-hidden="true"><path d="M14.1 10.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.8 1.3 10.3.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.2zM11.6 3c.7-.9 1.2-2 1-3.2-1 0-2.2.7-3 1.5-.6.7-1.2 1.9-1 3.1 1.1.1 2.3-.6 3-1.4z"/></svg>Get Weeekly free</a>
-            </div>
-            <nav class="footer-cols" aria-label="Footer">
-                <div>
-                    <p class="footer-head">Weeekly</p>
-                    <a href="#features">Features</a>
-                    <a href="#devices">Devices</a>
-                    <a href="#pricing">Pricing</a>
-                    <a href="#faq">FAQ</a>
-                </div>
-                <div>
-                    <p class="footer-head">Works on</p>
-                    <span>Mac</span>
-                    <span>iPad</span>
-                    <span>iPhone</span>
-                    <span>Apple Watch</span>
-                </div>
-                <div>
-                    <p class="footer-head">Say hi</p>
-                    <a href="mailto:khawro@gmail.com?subject=Weeekly">Email</a>
-                    <a href="mailto:khawro@gmail.com?subject=Weeekly%20Feedback">Feedback</a>
-                </div>
-            </nav>
-        </div>
-        <nav class="footer-compare" aria-label="Compare">
-            <p class="footer-head">Compare</p>
-            <a href="tweek-alternative/">Tweek alternative</a>
-            <a href="teuxdeux-alternative/">TeuxDeux alternative</a>
-            <a href="minimalist-mac-planner/">Minimalist Mac planner</a>
-        </nav>
-        <div class="footer-fine">
-            <p>© 2026 OFF Konrad Hawro, NIP PL6121837728. Apple, Mac, iPad, iPhone and Apple Watch are trademarks of Apple Inc.</p>
-            <nav class="footer-legal" aria-label="Legal">
-                <a class="footer-email" href="mailto:khawro@gmail.com?subject=Weeekly">Email</a>
-                <a href="privacy.html">Privacy Policy</a>
-                <a href="terms.html">Terms of Use</a>
-                <a href="support.html">Support</a>
-            </nav>
-        </div>
-    </div>
-</footer>
-
-
-<script src="script.js"></script>
+<footer><div class="footer-top"><a class="wordmark" href="#main">weeekly<i>.</i></a><span>An independent little app for the week ahead.</span></div><div class="footer-links"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:khawro@gmail.com?subject=Weeekly">Say hello</a><a href="tweek-alternative/">Tweek alternative</a><a href="teuxdeux-alternative/">TeuxDeux alternative</a><a href="minimalist-mac-planner/">Minimalist Mac planner</a></div><p class="legal">© 2026 OFF Konrad Hawro, NIP PL6121837728. Apple, Mac, iPad, iPhone and Apple Watch are trademarks of Apple Inc.</p></footer>
+</div>
+<script>
+const preview=document.getElementById('app-screen');
+const themeButtons=document.querySelectorAll('[data-theme]');
+themeButtons.forEach(button=>button.addEventListener('click',()=>{
+ const theme=button.dataset.theme;
+ if(!['light','meadow','dark'].includes(theme))return;
+ preview.src='assets/mac-'+theme+'.webp';
+ preview.alt='Weeekly on Mac in '+button.textContent+' theme, showing the week in seven columns';
+ themeButtons.forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+}));
+</script>
 <script data-goatcounter="https://weeekly.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-</body>
-</html>
+</body></html>
